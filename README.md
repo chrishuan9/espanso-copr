@@ -46,7 +46,7 @@ If the upstream developers release a brand new version of Espanso (e.g., upgradi
    git commit -m "Update package version to X.Y.Z"
    git push origin main
 
-```
+   ```
 
 2. Log in to the [Fedora Copr Portal](https://copr.fedorainfracloud.org/).
 3. Navigate to your [project](https://copr.fedorainfracloud.org/coprs/chuang/espanso-wayland/), select the `espanso` package, and click **Build**.
